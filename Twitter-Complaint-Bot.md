@@ -143,3 +143,8 @@ complaint_bot.speed_finder()
 complaint_bot.twitter_operator()
 # This program should be executed every one hour in a cloud to check the speed
 ```
+2. passcode.py
+```Python
+USER_NAME = "testbot134"
+PASSWORD = "***************"
+```
